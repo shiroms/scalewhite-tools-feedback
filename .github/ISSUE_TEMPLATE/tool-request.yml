@@ -20,3 +20,10 @@ body:
     attributes:
       label: Use case
       placeholder: "When would this tool be useful?"
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example / Reference
+      description: Link or screenshot of a similar tool (optional)
+      placeholder: "Example: https://example.com/tool"
