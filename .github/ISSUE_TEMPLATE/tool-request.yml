@@ -1,0 +1,22 @@
+name: Tool Request
+description: Suggest a new tool
+title: "Tool request: "
+
+body:
+  - type: input
+    id: tool-name
+    attributes:
+      label: Tool name
+      placeholder: Example: Markdown Preview
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: What should the tool do?
+
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Use case
+      placeholder: When would this tool be useful?
