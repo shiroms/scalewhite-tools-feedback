@@ -1,6 +1,6 @@
 name: Tool Request
 description: Suggest a new tool
-title: "Tool request: "
+title: "[Tool request] "
 
 body:
   - type: input
